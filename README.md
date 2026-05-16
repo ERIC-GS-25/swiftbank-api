@@ -69,14 +69,16 @@ Open `index.html` directly in your browser. API runs on `http://localhost:8081`.
 ---
 
 ## 📂 Project Structure
-src/
-├── main/java/com/banking/bankingapi/
-│   ├── Account.java
-│   ├── AccountController.java
-│   ├── AccountRepository.java
-│   ├── GlobalExceptionHandler.java
-│   └── BankingApiApplication.java
-└── index.html
+
+```
+src/main/java/com/banking/bankingapi/
+├── Account.java
+├── AccountController.java
+├── AccountRepository.java
+├── GlobalExceptionHandler.java
+└── BankingApiApplication.java
+index.html
+```
 ---
 
 ## 👨‍💻 Author
